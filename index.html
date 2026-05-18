@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RefugioCDP - Adopta, Ama, Transforma Vidas</title>
+    <meta name="description"
+        content="Refugio de animales en La Costa. Rescatamos, rehabilitamos y encontramos hogares amorosos para mascotas abandonadas. Adopta tu compañero perfecto.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link href="style2.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar  o barra de apartados-->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i data-lucide="paw-print"></i> RefugioCDP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mascotas">Mascotas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <a href="login.html" class="btn btn-adoptar">
+                        <i data-lucide="log-in" style="width:18px;height:18px;"></i> Iniciar Sesion
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--    Hero principal  -->
+    <section class="hero-section">
+        <div class="hero-bg-image"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800">
+                    <h1>Encuentra tu Compañero Perfecto</h1>
+                    <p class="lead mb-4">
+                        En RefugioCDP rescatamos, rehabilitamos y encontramos hogares llenos de amor para mascotas
+                        abandonadas.
+                        Todas nuestras mascotas estan vacunadas, desparasitadas y listas para una nueva vida junto a ti.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#mascotas" class="btn btn-primary-custom">
+                            <i data-lucide="heart" style="width:20px;height:20px;"></i> Ver Mascotas
+                        </a>
+                        <a href="nosotros.html" class="btn btn-secondary-custom">
+                            Conocenos
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-5 mt-5 mt-lg-0 d-none d-lg-block" data-aos="fade-left" data-aos-duration="800"
+                    data-aos-delay="200">
+                    <img src="https://wallpapers.com/images/hd/cat-and-dog-on-grass-ovp9bpqeddqsjbb0.jpg"
+                        alt="Mascotas felices esperando adopcion" class="img-fluid hero-image"
+                        style="border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios del Refugio-->
+    <section class="section-services py-5">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-5 section-title">Por que elegir RefugioCDP?</h2>
+                    <p class="section-subtitle">Nos comprometemos con el bienestar integral de cada uno de nuestros
+                        animales</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon bg-vacunas">
+                            <i data-lucide="syringe"></i>
+                        </div>
+                        <h5>Vacunacion Completa</h5>
+                        <p>Todas nuestras mascotas reciben el esquema completo de vacunacion antes de la adopcion.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon bg-despara">
+                            <i data-lucide="pill"></i>
+                        </div>
+                        <h5>Desparasitacion</h5>
+                        <p>Realizamos tratamientos completos de desparasitacion interna y externa.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon bg-esteri">
+                            <i data-lucide="scissors"></i>
+                        </div>
+                        <h5>Esterilizacion</h5>
+                        <p>Promovemos la tenencia responsable con esterilizacion gratuita incluida.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-icon bg-chip">
+                            <i data-lucide="cpu"></i>
+                        </div>
+                        <h5>Libreta de la mascota</h5>
+                        <p>Identificacion para tu mascota.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadisticas (informacion de refugio) -->
+    <section class="stats-section" data-aos="fade-up">
+        <div class="stats-bg-image"></div>
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="stat-item">
+                        <i data-lucide="heart"></i>
+                        <h3 class="counter" data-target="20">0</h3>
+                        <p>Mascotas Disponibles</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="stat-item">
+                        <i data-lucide="home"></i>
+                        <h3 class="counter" data-target="150">0</h3>
+                        <p>Adopciones Exitosas</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="stat-item">
+                        <i data-lucide="users"></i>
+                        <h3 class="counter" data-target="50">0</h3>
+                        <p>Familias Felices</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-item">
+                        <i data-lucide="calendar"></i>
+                        <h3 class="counter" data-target="4">0</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtro de las amscotas-->
+    <section class="filter-section" id="filtros">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <h4>
+                        <i data-lucide="paw-print" style="width:24px;height:24px;color:var(--color-primary);"></i>
+                        Nuestras Mascotas
+                    </h4>
+                </div>
+                <div class="col-md-8">
+                    <div class="row g-3">
+                        <div class="col-md-3">
+                            <select class="form-select" id="filtroEspecie">
+                                <option value="">Todas las especies</option>
+                                <option value="Perro">Perros</option>
+                                <option value="Gato">Gatos</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <select class="form-select" id="filtroEdad">
+                                <option value="">Todas las edades</option>
+                                <option value="1-2">1-2 Años</option>
+                                <option value="3-5">3-5 Años</option>
+                                <option value="6+">6+ Años</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <select class="form-select" id="filtroTamano">
+                                <option value="">Todos los tamaños</option>
+                                <option value="pequeno">Pequeño</option>
+                                <option value="mediano">Mediano</option>
+                                <option value="grande">Grande</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" class="form-control" id="buscarNombre"
+                                placeholder="Buscar por nombre...">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion de las mascotas-->
+    <section id="mascotas" class="mascotas-section">
+        <div class="container">
+            <div id="mascotasContainer" class="row g-4">
+                <!-- Aca se cargaran las mascotas mediando js -->
+            </div>
+
+            <!-- Pantalla de carga de las mascotas -->
+            <div id="loading" class="text-center py-5">
+                <div class="spinner-border" role="status">
+                    <span class="visually-hidden">Cargando...</span>
+                </div>
+                <p class="mt-3">Cargando mascotas...</p>
+            </div>
+
+            <!-- Barra de paginas -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <nav aria-label="Paginacion de mascotas">
+                        <ul class="pagination justify-content-center" id="paginacion">
+
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MODAL 3D INTERACTIVO PARA MASCOTAS
+         ============================================ -->
+
+    <!-- Modal Principal con Carrusel 3D -->
+    <div id="galeria-modal-3d" class="modal-3d">
+        <span class="close-btn-3d" onclick="closeGallery3D()">&times;</span>
+
+        <!-- Info de la mascota  -->
+        <div class="modal-3d-header">
+            <h3 id="modal3d-nombre"></h3>
+            <div id="modal3d-badges"></div>
+        </div>
+
+        <div class="vibe-container">
+            <!-- Izquierda , derecha  -->
+            <button class="nav-btn-3d prev-3d" onclick="rotateCarousel3D(1)">&#10094;</button>
+            <button class="nav-btn-3d next-3d" onclick="rotateCarousel3D(-1)">&#10095;</button>
+
+            <!-- El carrusel 3D -->
+            <div class="carousel-3d" id="carousel-3d">
+            </div>
+        </div>
+
+        <!-- Extras-->
+        <div class="modal-3d-actions">
+            <button class="btn btn-ver-mascota" onclick="verDetallesMascota3D()">
+                <i class="fas fa-info-circle"></i> Ver Detalles
+            </button>
+            <button class="btn btn-adoptar-mascota" onclick="solicitarAdopcion3D()">
+                <i class="fas fa-heart"></i> Quiero Adoptar
+            </button>
+        </div>
+    </div>
+
+    <!-- Capa de Imagen Expandida con Zoom -->
+    <div id="detail-layer-3d" class="detail-layer-3d">
+        <span class="detail-close-btn-3d" onclick="closeExpandedImage3D()">&times;</span>
+
+
+        <!--  zoom -->
+        <div class="expanded-img-container" id="expanded-img-container">
+            <img src="" alt="Imagen Expandida" class="expanded-img-3d" id="expanded-img-3d">
+        </div>
+    </div>
+
+    <!-- Modal para detalles de la  mascota -->
+    <div class="modal fade" id="mascotaModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mascotaModalLabel"></h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="mascotaModalBody">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para solicitud de adopcion -->
+    <div class="modal fade" id="adopcionModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header"
+                    style="background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));">
+                    <h5 class="modal-title text-white">
+                        <i data-lucide="heart" style="width:20px;height:20px;"></i> Solicitar Adopcion
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="adopcionForm">
+                        <input type="hidden" id="mascotaId" name="mascota_id">
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="telefono" class="form-label">Telefono de contacto *</label>
+                                <input type="tel" class="form-control" id="telefono" name="telefono" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="tipo_vivienda" class="form-label">Tipo de vivienda *</label>
+                                <select class="form-select" id="tipo_vivienda" name="tipo_vivienda" required>
+                                    <option value="">Seleccionar...</option>
+                                    <option value="casa">Casa</option>
+                                    <option value="apartamento">Apartamento</option>
+                                    <option value="finca">Finca</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mt-2">
+                            <div class="col-md-6">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="tiene_patio" name="tiene_patio">
+                                    <label class="form-check-label" for="tiene_patio">
+                                        Tengo patio o jardin
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3 mt-3">
+                            <label for="experiencia_mascotas" class="form-label">Experiencia con mascotas</label>
+                            <textarea class="form-control" id="experiencia_mascotas" name="experiencia_mascotas"
+                                rows="2" placeholder="Cuentanos sobre tu experiencia previa con mascotas..."></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="otros_animales" class="form-label">Tienes otras mascotas?</label>
+                            <textarea class="form-control" id="otros_animales" name="otros_animales" rows="2"
+                                placeholder="Describe si tienes otras mascotas en casa..."></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="motivo_adopcion" class="form-label">Por que quieres adoptar esta mascota?
+                                *</label>
+                            <textarea class="form-control" id="motivo_adopcion" name="motivo_adopcion" rows="3"
+                                placeholder="Cuentanos por que quieres adoptar esta mascota..." required></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje adicional</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="3"
+                                placeholder="Cualquier informacion adicional que quieras compartir..."></textarea>
+                        </div>
+
+                        <div class="alert alert-info">
+                            <i data-lucide="info" style="width:18px;height:18px;"></i>
+                            <strong>Importante:</strong> Todo estos procesos se hacen con el fin de seguridad y poder
+                            enviar recomendacion acerca de la adopcion Gracias por tu comprension y colaboracion.
+                        </div>
+
+                        <button type="submit" class="btn btn-submit w-100">
+                            <i data-lucide="send" style="width:18px;height:18px;"></i> Enviar Solicitud de Adopcion
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <!-- Informacion del Lugar y horarios -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="paw-print" style="color: var(--color-accent);"></i> RefugioCDP
+                    </h5>
+                    <p class="footer-text">Desde 2024 rescatamos, rehabilitamos y encontramos hogares amorosos para
+                        mascotas abandonadas en La Costa, Argentina.</p>
+
+                    <div class="schedule-box">
+                        <h6 class="schedule-title">
+                            <i data-lucide="clock" style="width:16px;height:16px;color:var(--color-accent);"></i>
+                            Horarios de Atencion
+                        </h6>
+                        <div class="schedule-list">
+                            <div class="schedule-item">
+                                <span>Lunes a Viernes</span>
+                                <span>9:00 - 18:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Sabados</span>
+                                <span>9:00 - 16:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Domingos</span>
+                                <span>10:00 - 14:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contacto del lugar -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="phone" style="color: #10b981;"></i> Contacto
+                    </h5>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+54 ##### ####</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="message-circle"></i>
+                            <span>+54 9 ##### ####</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>info@########</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Partido de La Costa<br>Buenos Aires, Argentina</span>
+                        </div>
+                    </div>
+
+                    <div class="emergency-box">
+                        <h6 class="emergency-title">
+                            <i data-lucide="alert-circle" style="width:16px;height:16px;color:#ef4444;"></i> Emergencias
+                            24hs
+                        </h6>
+                        <div class="emergency-number">+54 #### ###-PETS</div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="map" style="color: var(--color-primary-light);"></i> Nuestra Ubicacion
+                    </h5>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106584.81508837813!2d-56.81139287109375!3d-36.66388540000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959c4de48a70cec1%3A0xa41b5e3d9e7bd8e9!2sPartido%20de%20La%20Costa%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1647890123456!5m2!1ses!2sar"
+                            width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <div class="mt-3">
+                        <button class="btn btn-outline-light btn-sm w-100" onclick="abrirGoogleMaps()">
+                            <i data-lucide="external-link" style="width:14px;height:14px;"></i> Ver en Google Maps
+                        </button>
+                    </div>
+                </div>
+                <!-- REDES SOCIALES Y ATAJOS -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="footer-title">
+                        <i data-lucide="heart" style="color: #ef4444;"></i>
+                        Siguenos
+                    </h5>
+
+                    <div class="social-grid">
+
+                        <a href="#" class="social-item facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+
+                        <a href="#" class="social-item instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+
+                        <a href="#" class="social-item twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                            <span>X</span>
+                        </a>
+
+                        <a href="#" class="social-item youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+
+                    </div>
+
+                    <div class="help-section">
+                        <h6 class="help-title">Enlaces Utiles</h6>
+
+                        <div class="help-links">
+                            <a href="index.html">Inicio</a>
+                            <a href="nosotros.html">Acerca de Nosotros</a>
+                            <a href="contacto.html">Contacto</a>
+                            <a href="login.html">Iniciar Sesion</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pequeño mensaje en el footer (la parte de abajo en el fondo) para las personas:) -->
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <p class="copyright">
+                                &copy; 2026 RefugioCDP.
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <p class="made-with-love">
+                                <i data-lucide="heart" style="width:16px;height:16px;color:#ef4444;"></i> Hecho con amor
+                                para nuestras mascotas
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

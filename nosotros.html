@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros -RefugioCDP</title>
+    <meta name="description"
+        content="Conoce la historia delRefugioCDP. Mas de 11 años dedicados al rescate, rehabilitacion y adopcion responsable de mascotas abandonadas.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar  o barra de apartados-->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i data-lucide="paw-print"></i>RefugioCDP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#mascotas">Mascotas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <a href="login.html" class="btn btn-adoptar">
+                        <i data-lucide="log-in" style="width:18px;height:18px;"></i> Iniciar Sesion
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero principal -->
+    <section class="about-hero">
+        <div class="about-hero-bg"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold text-white mb-4">
+                        RefugioCDP
+                    </h1>
+                    <p class="lead text-white mb-4" style="opacity: 0.9;">
+                        Mas de 3 años dedicados al rescate, rehabilitacion y adopcion responsable de mascotas
+                        abandonadas en el Partido de La Costa.
+                    </p>
+                    <div class="hero-stats-simple">
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <div class="stat-simple">
+                                    <h3>2024</h3>
+                                    <span>Fundacion</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-simple">
+                                    <h3>1,200+</h3>
+                                    <span>Rescatadas</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-simple">
+                                    <h3>950+</h3>
+                                    <span>Adoptadas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+                    <div class="about-images">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt6DRq1_DfPX7Ts4WK127Ia1J53nYvOcTPtA&s"
+                                    alt="Refugio instalaciones" class="img-fluid rounded shadow">
+                            </div>
+                            <div class="col-6">
+                                <img src="https://elements-resized.envatousercontent.com/elements-video-cover-images/files/6792d215-4883-4291-8fc4-a142e61edca3/inline_image_preview.jpg?w=500&cf_fit=cover&q=85&format=auto&s=fad1dc6d8356817cf23f540ee7486ed719f8c38c06a509b96293794a5ff723d1"
+                                    alt="Mascotas felices" class="img-fluid rounded shadow">
+                            </div>
+                            <div class="col-6">
+                                <img src="https://videocdn.cdnpk.net/videos/cd268097-9291-4b1b-b831-ab40612594f2/horizontal/thumbnails/large.jpg?semt=ais_hybrid&item_id=2730548&w=740&q=80"
+                                    alt="Cuidado veterinario" class="img-fluid rounded shadow">
+                            </div>
+                            <div class="col-6">
+                                <img src="https://images.pexels.com/videos/31675855/animal-animal-behavior-animal-caution-cat-31675855.jpeg"
+                                    alt="Voluntarios trabajando" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Linea de tiempo del lugar -->
+    <section class="py-5 position-relative" style="overflow: hidden; background-color: #f8f9fa;">
+
+        <!--CONTENEDOR DE PARTÍCULAS (HUELLAS)-->
+        <div id="particles-js"
+            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; z-index: 0; background: transparent !important;">
+        </div>
+
+        <div class="container position-relative" style="z-index: 1;">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-5 section-title">Nuestra Historia</h2>
+                    <p class="section-subtitle">
+                        Todo comenzó en 2024 cuando un grupo de amantes de los animales decidió hacer la diferencia en
+                        la vida de mascotas abandonadas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <!-- 2024 -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i data-lucide="sprout"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2024</span>
+                        <h4>Los Inicios</h4>
+                        <p> ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-marker">
+                        <i data-lucide="home"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2024</span>
+                        <h4>Nuevo Hogar</h4>
+                        <p>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2025 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-marker">
+                        <i data-lucide="stethoscope"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2025</span>
+                        <h4>Clínica Veterinaria</h4>
+                        <p>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2025 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-marker">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2025</span>
+                        <h4>Reconocimiento</h4>
+                        <p>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2026 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-marker">
+                        <i data-lucide="rocket"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2026</span>
+                        <h4>Expansión Digital</h4>
+                        <p>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--  Instalaciones del lugar  + informacion-->
+    <section class="py-5 bg-cream">
+        <div class="container">
+            <div class="row mb-5" data-aos="fade-up">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 section-title">Nuestras Instalaciones</h2>
+                    <p class="section-subtitle">
+                        Contamos con instalaciones modernas diseñadas especificamente para el bienestar de nuestras
+                        mascotas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <i data-lucide="building-2"></i>
+                        </div>
+                        <h4>Clinica Veterinaria</h4>
+                        <p>Quirofano equipado, sala de recuperacion, rayos X y laboratorio para analisis completos.</p>
+                        <ul class="facility-features">
+                            <li>Quirofano moderno</li>
+                            <li>Equipos de diagnostico</li>
+                            <li>Farmacia completa</li>
+                            <li>Sala de emergencias</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <i data-lucide="home"></i>
+                        </div>
+                        <h4>Areas de Alojamiento</h4>
+                        <p>Espacios amplios y comodos separados por especies, con areas de juego y descanso.</p>
+                        <ul class="facility-features">
+                            <li>50 espacios para perros</li>
+                            <li>30 espacios para gatos</li>
+                            <li>Area de cuarentena</li>
+                            <li>Espacios de socializacion</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <h4>Centro de Entrenamiento</h4>
+                        <p>Area dedicada al entrenamiento y socializacion de mascotas para facilitar su adopcion.</p>
+                        <ul class="facility-features">
+                            <li>Pista de entrenamiento</li>
+                            <li>Area de socializacion</li>
+                            <li>Juegos y obstaculos</li>
+                            <li>Sala de terapia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Personal  importante del lugar  -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5" data-aos="fade-up">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 section-title">Nuestro Equipo</h2>
+                    <p class="section-subtitle">
+                        Un equipo apasionado de profesionales y voluntarios dedicados al bienestar animal.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRd_yA0wfjLGXVJOsggSPVJc8pPZXrdMyUOg&s"
+                                alt=" Maria Gonzalez">
+                        </div>
+                        <div class="team-info">
+                            <h5> Maria Gonzalez</h5>
+                            <p class="team-role">distribuidora</p>
+                            <p class="team-description"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRd_yA0wfjLGXVJOsggSPVJc8pPZXrdMyUOg&s"
+                                alt="Carlos Rodriguez">
+                        </div>
+                        <div class="team-info">
+                            <h5>Masorca</h5>
+                            <p class="team-role">Director General</p>
+                            <p class="team-description">Fundador del refugio, especialista en gestion de organizaciones
+                                sin fines de lucro.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRd_yA0wfjLGXVJOsggSPVJc8pPZXrdMyUOg&s"
+                                alt="Ana Martinez">
+                        </div>
+                        <div class="team-info">
+                            <h5>Ana Martinez</h5>
+                            <p class="team-role">Coordinadora de Adopciones</p>
+                            <p class="team-description"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRd_yA0wfjLGXVJOsggSPVJc8pPZXrdMyUOg&s"
+                                alt="Luis Fernandez">
+                        </div>
+                        <div class="team-info">
+                            <h5>Luis Fernandez</h5>
+                            <p class="team-role">Entrenador Canino</p>
+                            <p class="team-description"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini hero de Voluntarios -->
+    <section class="volunteer-section">
+        <div class="volunteer-bg"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="display-5 fw-bold text-white mb-4">Quieres Ser Voluntario?</h2>
+                    <p class="lead text-white mb-4" style="opacity: 0.9;">
+                        Unite a nuestro equipo de mas de 50 voluntarios activos. Hay muchas formas de ayudar, desde
+                        cuidado directo hasta apoyo administrativo.
+                    </p>
+                    <div class="volunteer-benefits">
+                        <div class="benefit-item">
+                            <i data-lucide="heart"></i>
+                            <span>Experiencia gratificante</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="users"></i>
+                            <span>Comunidad increible</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="badge-check"></i>
+                            <span>Certificado de voluntariado</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="clock"></i>
+                            <span>Horarios flexibles</span>
+                        </div>
+                    </div>
+                    <a href="contacto.html" class="btn btn-primary-custom mt-4">
+                        <i data-lucide="hand-helping" style="width:20px;height:20px;"></i> Quiero Ser Voluntario
+                    </a>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0" data-aos="fade-left" data-aos-delay="200">
+                    <div class="volunteer-stats">
+                        <div class="stat-box">
+                            <h3>52</h3>
+                            <p>Voluntarios Activos</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>1,200</h3>
+                            <p>Horas Mensuales</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>15</h3>
+                            <p>Areas de Trabajo</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>98%</h3>
+                            <p>Satisfaccion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Titulos o certificaciones del lugar -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5" data-aos="fade-up">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 section-title">Certificaciones y Reconocimientos</h2>
+                    <p class="section-subtitle">
+                        Nuestro compromiso con la excelencia nos ha llevado a obtener importantes reconocimientos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="certification-card">
+                        <div class="cert-icon">
+                            <i data-lucide="badge" style="width:48px;height:48px;color:var(--color-accent);"></i>
+                        </div>
+                        <h5>Mejor Asesoramiento </h5>
+                        <p>En recomendacion de cuidado animal</p>
+                        <span class="cert-year">2024</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="certification-card">
+                        <div class="cert-icon">
+                            <i data-lucide="shield-check" style="width:48px;height:48px;color:#10b981;"></i>
+                        </div>
+                        <h5>Cuidado animal</h5>
+                        <p>Servicios Veterinarios</p>
+                        <span class="cert-year">2025</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="certification-card">
+                        <div class="cert-icon">
+                            <i data-lucide="trophy" style="width:48px;height:48px;color:var(--color-primary);"></i>
+                        </div>
+                        <h5>Mejor Refugio Regional</h5>
+                        <p>Asociacion Proteccion Animal</p>
+                        <span class="cert-year">2025</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="certification-card">
+                        <div class="cert-icon">
+                            <i data-lucide="leaf" style="width:48px;height:48px;color:#22c55e;"></i>
+                        </div>
+                        <h5>Eco-Friendly</h5>
+                        <p></p>
+                        <span class="cert-year">2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <!-- Informacion del Lugar y horarios -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="paw-print" style="color: var(--color-accent);"></i> RefugioCDP
+                    </h5>
+                    <p class="footer-text">Desde 2024 rescatamos, rehabilitamos y encontramos hogares amorosos para
+                        mascotas abandonadas en La Costa, Argentina.</p>
+
+                    <div class="schedule-box">
+                        <h6 class="schedule-title">
+                            <i data-lucide="clock" style="width:16px;height:16px;color:var(--color-accent);"></i>
+                            Horarios de Atencion
+                        </h6>
+                        <div class="schedule-list">
+                            <div class="schedule-item">
+                                <span>Lunes a Viernes</span>
+                                <span>9:00 - 18:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Sabados</span>
+                                <span>9:00 - 16:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Domingos</span>
+                                <span>10:00 - 14:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contacto del lugar -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="phone" style="color: #10b981;"></i> Contacto
+                    </h5>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+54 ##### ####</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="message-circle"></i>
+                            <span>+54 9 ##### ####</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>info@########</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Partido de La Costa<br>Buenos Aires, Argentina</span>
+                        </div>
+                    </div>
+
+                    <div class="emergency-box">
+                        <h6 class="emergency-title">
+                            <i data-lucide="alert-circle" style="width:16px;height:16px;color:#ef4444;"></i> Emergencias
+                            24hs
+                        </h6>
+                        <div class="emergency-number">+54 #### ###-PETS</div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="map" style="color: var(--color-primary-light);"></i> Nuestra Ubicacion
+                    </h5>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106584.81508837813!2d-56.81139287109375!3d-36.66388540000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959c4de48a70cec1%3A0xa41b5e3d9e7bd8e9!2sPartido%20de%20La%20Costa%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1647890123456!5m2!1ses!2sar"
+                            width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <div class="mt-3">
+                        <button class="btn btn-outline-light btn-sm w-100" onclick="abrirGoogleMaps()">
+                            <i data-lucide="external-link" style="width:14px;height:14px;"></i> Ver en Google Maps
+                        </button>
+                    </div>
+                </div>
+                 <!-- REDES SOCIALES Y ATAJOS -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="footer-title">
+                        <i data-lucide="heart" style="color: #ef4444;"></i>
+                        Síguenos
+                    </h5>
+
+                    <div class="social-grid">
+
+                        <a href="#" class="social-item facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+
+                        <a href="#" class="social-item instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+
+                        <a href="#" class="social-item twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                            <span>X</span>
+                        </a>
+
+                        <a href="#" class="social-item youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+
+                    </div>
+
+                    <div class="help-section">
+                        <h6 class="help-title">Enlaces Útiles</h6>
+
+                        <div class="help-links">
+                            <a href="index.html">Inicio</a>
+                            <a href="nosotros.html">Acerca de Nosotros</a>
+                            <a href="contacto.html">Contacto</a>
+                            <a href="login.html">Iniciar Sesión</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pequeño mensaje en el footer (la parte de abajo en el fondo) para las personas:) -->
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <p class="copyright">
+                                &copy; 2026 RefugioCDP.
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <p class="made-with-love">
+                                <i data-lucide="heart" style="width:16px;height:16px;color:#ef4444;"></i> Hecho con amor
+                                para nuestras mascotas
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </footer>
+    <!-- Scripts  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-out-cubic',
+                once: true,
+                offset: 50
+            });
+            const navbar = document.querySelector('.navbar-custom');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+        });
+        window.onload = function () {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": {
+                            "value": 20, // CANTIDAD DE LAS PARTICULAS QUE SE VAN A MOSTRAR
+                            "density": { "enable": true, "value_area": 800 }
+                        },
+                        // ACA PONEMOS LA IMAGEN DE LA PARTICULA QUE QUEREMOS  PONER EN MI CASO ES LA DE HUELLAS DE ANIMALITO
+                        "shape": {
+                            "type": "image", 
+                            "image": {
+                                "src": "huellas-de-garras.png",
+                                "width": 100,
+                                "height": 100
+                            }
+                        },
+                        "opacity": {
+                            "value": 0.2,
+                            "random": false
+                        },
+                        "size": {
+                            "value": 25, 
+                            "random": true 
+                        },
+                        "line_linked": {
+                            "enable": false 
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 1.5, 
+                            "direction": "top", 
+                            "random": true,
+                            "straight": false,
+                            "out_mode": "out"
+                        }
+                    },
+                    "interactivity": {
+                        "events": {
+                            "onhover": { "enable": false },
+                            "onclick": { "enable": false }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            }
+        }
+    </script>
+</body>
+
+</html>

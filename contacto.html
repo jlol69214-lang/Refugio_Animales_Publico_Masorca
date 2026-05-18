@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto -RefugioCDP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar  o barra de apartados-->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i data-lucide="paw-print"></i>RefugioCDP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#mascotas">Mascotas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <a href="login.html" class="btn btn-adoptar">
+                        <i data-lucide="log-in" style="width:18px;height:18px;"></i> Iniciar Sesion
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero principal  -->
+    <section class="hero-section" style="min-height: 60vh;">
+        <div class="hero-bg-image"
+            style="background-image: url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1920&q=80');">
+        </div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <h1>Contactanos</h1>
+                    <p class="lead mb-4">
+                        Tienes preguntas sobre adopcion, quieres ser voluntario o necesitas mas informacion?
+                        Estamos aqui para ayudarte. Contactanos y te responderemos lo antes posible.
+                    </p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="contact-info-item"
+                                style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);">
+                                <i data-lucide="phone"
+                                    style="width:32px;height:32px;color:var(--color-accent);margin-bottom:0.5rem;"></i>
+                                <h5 class="text-white">Telefono</h5>
+                                <p class="text-white mb-0">+54 #### ####</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="contact-info-item"
+                                style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);">
+                                <i data-lucide="mail"
+                                    style="width:32px;height:32px;color:var(--color-accent);margin-bottom:0.5rem;"></i>
+                                <h5 class="text-white">Email</h5>
+                                <p class="text-white mb-0">info@######.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="form-card">
+                        <div class="card-header">
+                            <h4 class="mb-0"><i data-lucide="mail" style="width:24px;height:24px;"></i> Envianos un
+                                Mensaje</h4>
+                        </div>
+                        <div class="card-body">
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="nombre" class="form-label">Nombre Completo *</label>
+                                            <input type="text" class="form-control" id="nombre" name="nombre" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">Email *</label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="telefono" class="form-label">Telefono</label>
+                                            <input type="tel" class="form-control" id="telefono" name="telefono">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="tipo" class="form-label">Tipo de Consulta *</label>
+                                            <select class="form-select" id="tipo" name="tipo" required>
+                                                <option value="">Seleccionar...</option>
+                                                <option value="adopcion">Consulta sobre Adopcion</option>
+                                                <option value="voluntariado">Quiero ser Voluntario</option>
+                                                <option value="donacion">Informacion sobre Donaciones</option>
+                                                <option value="general">Consulta General</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="asunto" class="form-label">Asunto *</label>
+                                    <input type="text" class="form-control" id="asunto" name="asunto" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="mensaje" class="form-label">Mensaje *</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="5"
+                                        placeholder="Escribe tu mensaje aqui..." required></textarea>
+                                </div>
+
+                                <div class="alert alert-info">
+                                    <i data-lucide="info" style="width:18px;height:18px;"></i>
+                                    <strong>Tiempo de respuesta:</strong> Respondemos todas las consultas en un plazo
+                                    maximo de 24 horas.
+                                </div>
+
+                                <button type="submit" class="btn btn-submit w-100">
+                                    <i data-lucide="send" style="width:18px;height:18px;"></i> Enviar Mensaje
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informacion de el refugio   -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="form-card mb-4">
+                        <div class="card-header">
+                            <h5 class="mb-0"><i data-lucide="map-pin" style="width:20px;height:20px;"></i> Informacion
+                                de Contacto</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="contact-item mb-3" style="color: var(--color-text);">
+                                <i data-lucide="map-pin" style="width:18px;height:18px;color:var(--color-accent);"></i>
+                                <div>
+                                    <strong>Direccion:</strong><br>
+                                    Partido de La Costa<br>
+                                    Buenos Aires, Argentina
+                                </div>
+                            </div>
+
+                            <div class="contact-item mb-3" style="color: var(--color-text);">
+                                <i data-lucide="phone" style="width:18px;height:18px;color:var(--color-primary);"></i>
+                                <div>
+                                    <strong>Telefono:</strong><br>
+                                    +54 ###### #####
+                                </div>
+                            </div>
+
+                            <div class="contact-item mb-3" style="color: var(--color-text);">
+                                <i data-lucide="message-circle" style="width:18px;height:18px;color:#25D366;"></i>
+                                <div>
+                                    <strong>WhatsApp:</strong><br>
+                                    +54 9 ##### ####
+                                </div>
+                            </div>
+
+                            <div class="contact-item mb-3" style="color: var(--color-text);">
+                                <i data-lucide="mail" style="width:18px;height:18px;color:var(--color-primary);"></i>
+                                <div>
+                                    <strong>Email:</strong><br>
+                                    info@#########.com
+                                </div>
+                            </div>
+
+                            <div class="contact-item" style="color: var(--color-text);">
+                                <i data-lucide="alert-circle"
+                                    style="width:18px;height:18px;color:var(--color-accent);"></i>
+                                <div>
+                                    <strong>Emergencias 24hs:</strong><br>
+                                    +54 ######-PETS
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <div class="card-header"
+                            style="background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));">
+                            <h5 class="mb-0"><i data-lucide="clock" style="width:20px;height:20px;"></i> Horarios de
+                                Atencion</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="schedule-item"
+                                style="display: flex; justify-content: space-between; padding: 0.5rem 0; color: var(--color-text);">
+                                <span>Lunes a Viernes</span>
+                                <span style="color: var(--color-primary); font-weight: 600;">9:00 - 18:00</span>
+                            </div>
+                            <div class="schedule-item"
+                                style="display: flex; justify-content: space-between; padding: 0.5rem 0; color: var(--color-text);">
+                                <span>Sabados</span>
+                                <span style="color: var(--color-primary); font-weight: 600;">9:00 - 16:00</span>
+                            </div>
+                            <div class="schedule-item"
+                                style="display: flex; justify-content: space-between; padding: 0.5rem 0; color: var(--color-text);">
+                                <span>Domingos</span>
+                                <span style="color: var(--color-primary); font-weight: 600;">10:00 - 14:00</span>
+                            </div>
+                            <hr>
+                            <div class="text-center">
+                                <small style="color: var(--color-text-light);">
+                                    <i data-lucide="info" style="width:14px;height:14px;"></i>
+                                    Para adopciones, recomendamos agendar cita previa
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <section class="py-5 bg-cream">
+        <div class="container">
+            <div class="row" data-aos="fade-up">
+                <div class="col-12">
+                    <h3 class="text-center mb-4 section-title">
+                        <i data-lucide="map" style="width:28px;height:28px;color:var(--color-primary);"></i> Nuestra
+                        Ubicacion
+                    </h3>
+                    <div class="map-container-large">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106584.81508837813!2d-56.81139287109375!3d-36.66388540000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959c4de48a70cec1%3A0xa41b5e3d9e7bd8e9!2sPartido%20de%20La%20Costa%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1647890123456!5m2!1ses!2sar"
+                            width="100%" height="400" style="border:0; border-radius: 15px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="text-center mt-3">
+                        <button class="btn btn-primary-custom" onclick="abrirGoogleMaps()">
+                            <i data-lucide="external-link" style="width:18px;height:18px;"></i> Ver en Google Maps
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <!-- Informacion del Lugar y horarios -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="paw-print" style="color: var(--color-accent);"></i> RefugioCDP
+                    </h5>
+                    <p class="footer-text">Desde 2024 rescatamos, rehabilitamos y encontramos hogares amorosos para
+                        mascotas abandonadas en La Costa, Argentina.</p>
+
+                    <div class="schedule-box">
+                        <h6 class="schedule-title">
+                            <i data-lucide="clock" style="width:16px;height:16px;color:var(--color-accent);"></i>
+                            Horarios de Atencion
+                        </h6>
+                        <div class="schedule-list">
+                            <div class="schedule-item">
+                                <span>Lunes a Viernes</span>
+                                <span>9:00 - 18:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Sabados</span>
+                                <span>9:00 - 16:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Domingos</span>
+                                <span>10:00 - 14:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contacto del lugar -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="phone" style="color: #10b981;"></i> Contacto
+                    </h5>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+54 ###### ####</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="message-circle"></i>
+                            <span>+54 9 ###### ####</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>info@########</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Partido de La Costa<br>Buenos Aires, Argentina</span>
+                        </div>
+                    </div>
+
+                    <div class="emergency-box">
+                        <h6 class="emergency-title">
+                            <i data-lucide="alert-circle" style="width:16px;height:16px;color:#ef4444;"></i> Emergencias
+                            24hs
+                        </h6>
+                        <div class="emergency-number">+54 ### ####-PETS</div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i data-lucide="map" style="color: var(--color-primary-light);"></i> Nuestra Ubicacion
+                    </h5>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106584.81508837813!2d-56.81139287109375!3d-36.66388540000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959c4de48a70cec1%3A0xa41b5e3d9e7bd8e9!2sPartido%20de%20La%20Costa%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1647890123456!5m2!1ses!2sar"
+                            width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <div class="mt-3">
+                        <button class="btn btn-outline-light btn-sm w-100" onclick="abrirGoogleMaps()">
+                            <i data-lucide="external-link" style="width:14px;height:14px;"></i> Ver en Google Maps
+                        </button>
+                    </div>
+                </div>
+                <!-- REDES SOCIALES Y ATAJOS -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="footer-title">
+                        <i data-lucide="heart" style="color: #ef4444;"></i>
+                        Síguenos
+                    </h5>
+
+                    <div class="social-grid">
+
+                        <a href="#" class="social-item facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-item instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="social-item twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                            <span>X</span>
+                        </a>
+                        <a href="#" class="social-item youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+
+                    </div>
+
+                    <div class="help-section">
+                        <h6 class="help-title">Enlaces Útiles</h6>
+
+                        <div class="help-links">
+                            <a href="index.html">Inicio</a>
+                            <a href="nosotros.html">Acerca de Nosotros</a>
+                            <a href="contacto.html">Contacto</a>
+                            <a href="login.html">Iniciar Sesión</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pequeño mensaje en el footer (la parte de abajo en el fondo) para las personas:) -->
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <p class="copyright">
+                                &copy; 2026 RefugioCDP.
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <p class="made-with-love">
+                                <i data-lucide="heart" style="width:16px;height:16px;color:#ef4444;"></i> Hecho con amor
+                                para nuestras mascotas
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+
+        lucide.createIcons();
+
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-out-cubic',
+                once: true,
+                offset: 50
+            });
+
+            const navbar = document.querySelector('.navbar-custom');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            //Envio de formulario      
+            document.getElementById('contactForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                const submitBtn = this.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Enviando...';
+                submitBtn.disabled = true;
+
+                setTimeout(() => {
+                    alert('Mensaje enviado correctamente. Te contactaremos pronto!');
+                    this.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>
